@@ -1,0 +1,43 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Initiative__c",
+                "referenceId": "Initiative__cRef1"
+            },
+            "Name": "Mobile App"
+        },
+        {
+            "attributes": {
+                "type": "Initiative__c",
+                "referenceId": "Initiative__cRef2"
+            },
+            "Name": "Mobile App",
+            "Status__c": "OPEN"
+        },
+        {
+            "attributes": {
+                "type": "Initiative__c",
+                "referenceId": "Initiative__cRef3"
+            },
+            "Name": "Website Refresh",
+            "Status__c": "OPEN"
+        },
+        {
+            "attributes": {
+                "type": "Initiative__c",
+                "referenceId": "Initiative__cRef4"
+            },
+            "Name": "Website Refresh",
+            "Start_Date__c": "2026-12-01",
+            "Status__c": "OPEN"
+        },
+        {
+            "attributes": {
+                "type": "Initiative__c",
+                "referenceId": "Initiative__cRef5"
+            },
+            "Name": "Website Refresh"
+        }
+    ]
+}
